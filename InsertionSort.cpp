@@ -45,3 +45,15 @@ void insertionsort(){ //prosedure insertion sort
         }
     }
 }
+
+void display(){
+    cout << endl;
+    cout << "\n=============";
+    cout << "\nElement array";
+    cout << "\n=============" << endl;
+
+    for (int j = 0; j < n; j++){
+        cout << arr[j] << endl;
+    }
+    cout << endl;
+}
