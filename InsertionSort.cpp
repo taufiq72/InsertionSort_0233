@@ -26,3 +26,8 @@ void input(){ //prosedure input
         cin >> arr[i];
     }
 }
+
+void insertionsort(){ //prosedure insertion sort
+    int temp;
+    int j;
+}
